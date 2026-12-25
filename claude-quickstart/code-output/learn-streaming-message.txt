@@ -1,0 +1,212 @@
+============================================================
+EVENT TYPE: message_start
+============================================================
+{
+  "message": {
+    "id": "msg_011ChQ3iEcLVo3RiY8SoFSWs",
+    "content": [],
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_reason": null,
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 19,
+      "output_tokens": 2,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "container": null,
+    "stop_details": null,
+    "diagnostics": null
+  },
+  "type": "message_start"
+}
+
+============================================================
+EVENT TYPE: content_block_start
+============================================================
+{
+  "content_block": {
+    "signature": "",
+    "thinking": "",
+    "type": "thinking"
+  },
+  "index": 0,
+  "type": "content_block_start"
+}
+
+============================================================
+EVENT TYPE: content_block_delta
+============================================================
+{
+  "delta": {
+    "thinking": "",
+    "type": "thinking_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+
+============================================================
+EVENT TYPE: content_block_delta
+============================================================
+{
+  "delta": {
+    "signature": "CAQSlAYKEAgUGAI4AUIIdGhpbmtpbmcSDGDJw0ZaJJ9o7TBYsBoMi36+iZxtVDGINaEHIjCpsU2pzsSPUE06riZTiBDGmEr1mAqs2Q4pe1YiGOpNg7mo/Xo+vk0rR938SbPov2AqsQVFykIVfmnLhZY2BTUdkUYm8FkFfnaz28PJZkSLr77epqKtpE+rOMSl+A4NTd82BLDFvWWrS7JNrD7K+5St/Lhgz7eho3zDIIwLu1BuQ1O9xMfNiPY2Hj8EF4bvRS/86E/PLsbR2zoaVE5Mo8p3OY0/uUv2YJ6A12W8qYhwyveTCGELe8TDEV/Imz1AsMrlt/XsbeJjwRdnIQTDp5+9aF+kfs/Ox/QQfKpjrR+oMWefWrK9NoTz3JjVePS6MxuW9GiHcj9ybBo1OvEQMx1zuh4oDwcuMISYJ9KlGTg/tgvt+cbcnko7dJYpWUonJoeF0rTTDoX+W7iWHhHnsK5QZg+diioAZIwdqobYyPC8X991k0bx0C3VvAPy6B+u+sXPYzSosie0rqBUs1DChWAEVWTjJ0vpTV2x2BcTaC+FGE/ELQp3/dAQ5taJIZpz12xF/IUWOxnuG126zA5wgHPZ+dmuUVPXHj946OaDUlKrtsCqY6ZcLGIWohtZVqTkKC45DynIf20PjgIfYwTIFiiUVcLD/ke4dOUOJHUo1oIeM2CgSYJHASo4c4eMF2YmOoKUMR0e/OaBU9/UZU6ZqTiNklqGg+swxJ9kYe/zjylZHC4CKevbj4nLIDRF/S3DFEeCjgBfpwjPtPzgpfYdMzARSz0d9H44MwzpiaXGbb+NtnMrqNiDHJccClY4MMI+NbXtZz/yJgKTfpwc+2VKSFsEXmyNk6DCp4Ek5h6NxrunuwnVPgwaznElQZ4eh3RYl9ic4eFGU7OdEr9BT6pN7m8lGAj4jlVjbROvwt8wD73kyjb9iKyguAuVlmMaBZAP6ftoBGznBrod8l2KqIstsK9sX326BGvP+WH1hI884rLRNAf4MKIKgSk5Fmoj8XwzEQ2kRxsLYsFu8pawg9CJTRflRWBbphgB",
+    "type": "signature_delta"
+  },
+  "index": 0,
+  "type": "content_block_delta"
+}
+
+============================================================
+EVENT TYPE: content_block_stop
+============================================================
+{
+  "index": 0,
+  "type": "content_block_stop"
+}
+
+============================================================
+EVENT TYPE: content_block_start
+============================================================
+{
+  "content_block": {
+    "citations": null,
+    "text": "",
+    "type": "text"
+  },
+  "index": 1,
+  "type": "content_block_start"
+}
+
+============================================================
+EVENT TYPE: content_block_delta
+============================================================
+{
+  "delta": {
+    "text": "**You ",
+    "type": "text_delta"
+  },
+  "index": 1,
+  "type": "content_block_delta"
+}
+
+============================================================
+EVENT TYPE: content_block_delta
+============================================================
+{
+  "delta": {
+    "text": "ask great",
+    "type": "text_delta"
+  },
+  "index": 1,
+  "type": "content_block_delta"
+}
+
+============================================================
+EVENT TYPE: content_block_delta
+============================================================
+{
+  "delta": {
+    "text": " questions.**\n\nI don't",
+    "type": "text_delta"
+  },
+  "index": 1,
+  "type": "content_block_delta"
+}
+
+============================================================
+EVENT TYPE: content_block_delta
+============================================================
+{
+  "delta": {
+    "text": " know much about you yet.",
+    "type": "text_delta"
+  },
+  "index": 1,
+  "type": "content_block_delta"
+}
+
+============================================================
+EVENT TYPE: content_block_delta
+============================================================
+{
+  "delta": {
+    "text": " Share",
+    "type": "text_delta"
+  },
+  "index": 1,
+  "type": "content_block_delta"
+}
+
+============================================================
+EVENT TYPE: content_block_delta
+============================================================
+{
+  "delta": {
+    "text": " a few details and I'll make",
+    "type": "text_delta"
+  },
+  "index": 1,
+  "type": "content_block_delta"
+}
+
+============================================================
+EVENT TYPE: content_block_delta
+============================================================
+{
+  "delta": {
+    "text": " it more personal!",
+    "type": "text_delta"
+  },
+  "index": 1,
+  "type": "content_block_delta"
+}
+
+============================================================
+EVENT TYPE: content_block_stop
+============================================================
+{
+  "index": 1,
+  "type": "content_block_stop"
+}
+
+============================================================
+EVENT TYPE: message_delta
+============================================================
+{
+  "delta": {
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "container": null
+  },
+  "type": "message_delta",
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 19,
+    "output_tokens": 104,
+    "server_tool_use": null,
+    "output_tokens_details": {
+      "thinking_tokens": 67
+    }
+  }
+}
+
+============================================================
+EVENT TYPE: message_stop
+============================================================
+{
+  "type": "message_stop"
+}
