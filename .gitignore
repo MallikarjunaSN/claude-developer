@@ -1,3 +1,5 @@
 .env
 .tooluse-venv/
 claude-quickstart/.venv
+.venv-1/
+.venv/
